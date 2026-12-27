@@ -38,3 +38,5 @@ pip install -r requirements-dev.txt          # then the same command also runs t
 
 ## Layout
 `app/knowledge.py` data · `app/engine.py` decision logic · `app/services.py` accounts/marketplace/services · `app/main.py` FastAPI routes · `static/` PWA front end · `tests/`
+
+
