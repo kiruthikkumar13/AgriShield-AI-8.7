@@ -15,6 +15,7 @@ def _crop(name):
     return CROPS[name]
 
 
+
 def economics(crop, acres=1.0, price=None):
     c = _crop(crop)
     acres = float(acres)
