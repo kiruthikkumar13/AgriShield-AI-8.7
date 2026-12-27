@@ -58,3 +58,4 @@ class Api(unittest.TestCase):
         rid = self.c.post("/api/requests", json={"crop": "onion", "qty_kg": 100, "target_kg": 20}, headers=bh).json()["id"]
         oid = self.c.post("/api/offers", json={"request_id": rid, "price_kg": 19, "qty_kg": 100}, headers=fh).json()["id"]
         self.assertEqual(self.c.post("/api/offers/%d/accept" % oid, headers=bh).json()["deal"]["total"], 1900)
+
